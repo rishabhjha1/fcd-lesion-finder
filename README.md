@@ -40,7 +40,7 @@ Time per scan with a GPU is roughly 1.5 to 2 hours. Most of that is FastSurfer.
 ### With Docker
 
 ```bash
-git clone https://github.com/<user>/fcd-lesion-finder.git
+git clone https://github.com/rishabhjha1/fcd-lesion-finder.git
 cd fcd-lesion-finder
 docker build -f docker/Dockerfile -t fcd-lesion-finder .
 ```
@@ -67,7 +67,7 @@ docker run -d --gpus all -p 127.0.0.1:7860:7860 \
 
 ```bash
 sudo apt install -y tcsh bc curl git libgomp1 dcm2niix
-git clone https://github.com/<user>/fcd-lesion-finder.git
+git clone https://github.com/rishabhjha1/fcd-lesion-finder.git
 bash fcd-lesion-finder/scripts/install.sh          # installs into ~/fcdfinder
 cp /path/to/license.txt ~/fcdfinder/license.txt
 source ~/fcdfinder/env.sh
