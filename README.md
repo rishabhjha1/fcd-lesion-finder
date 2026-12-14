@@ -161,11 +161,10 @@ fcdfinder models make --out models --e2 <nnU-Net folder> --e3 <nnU-Net folder> \
 
 ## Citation
 
-If you use this, please cite the paper (Jha, *Surface-informed volumetric segmentation of focal cortical
-dysplasia type II*, 2026) and the work it builds on: the Bonn FCD II dataset (Schuch et al., 2023,
+This work is builds on: the Bonn FCD II dataset (Schuch et al., 2023,
 OpenNeuro ds004199), MELD (Adler et al., 2017), nnU-Net (Isensee et al., 2021) and FastSurfer
 (Henschel et al., 2020).
 
 ## Licence
 
-GPL-3.0, as the MELD code the surface features are based on.
+GPL-3.0, as the MELD code's surface features are based on.
