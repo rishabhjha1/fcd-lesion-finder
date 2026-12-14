@@ -1,0 +1,22 @@
+# docker compose -f docker/docker-compose.yml up -d     then open http://localhost:7860
+# Change the three host paths first.
+services:
+  fcd-lesion-finder:
+    image: fcd-lesion-finder
+    ports:
+      - "127.0.0.1:7860:7860"        # local only. To open it to the network, drop "127.0.0.1:" and set FCDF_AUTH.
+    volumes:
+      - /path/to/models:/models:ro
+      - /path/to/freesurfer-licence-folder:/license:ro
+      - /path/to/data:/data
+    environment:
+      - FCDF_THREADS=8
+      # - FCDF_AUTH=user:password
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

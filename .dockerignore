@@ -1,0 +1,5 @@
+.git
+jobs
+models
+**/__pycache__
+*.tar
